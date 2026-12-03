@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#000000"/>
+  <path d="M150 132H224C268 132 296 158 296 202C296 246 268 272 224 272H150V132Z" stroke="#E11D23" stroke-width="24" stroke-linejoin="round"/>
+  <path d="M362 132H288C244 132 216 158 216 202C216 246 244 272 288 272H362V132Z" stroke="#E11D23" stroke-width="24" stroke-linejoin="round"/>
+  <text x="256" y="366" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="66" font-weight="600" letter-spacing="6">D.MARETTI</text>
+</svg>
